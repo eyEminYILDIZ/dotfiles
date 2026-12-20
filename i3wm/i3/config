@@ -20,6 +20,7 @@ for_window [class="zen"] border pixel 0
 for_window [class="vivaldi-stable"] border pixel 0
 for_window [class="microsoft-edge"] border pixel 0
 for_window [class="ghostty"] border pixel 0
+for_window [class="Handy"] floating enable, move position center
 
 #gaps inner all set 20
 #gaps outer current plus 5
@@ -309,5 +310,5 @@ for_window [class="copyq"] floating enable, resize set 700 500, move position ce
 # POLYBAR
 exec_always --no-startup-id $HOME/.config/polybar/launch.sh
 
-bindsym XF86MonBrightnessUp exec  "sudo brightnessctl set +5%"
-bindsym XF86MonBrightnessDown exec  "sudo brightnessctl set 5%-"
+bindsym XF86MonBrightnessUp exec  "sudo brightnessctl set +2%"
+bindsym XF86MonBrightnessDown exec  "sudo brightnessctl set 2%-"
